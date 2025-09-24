@@ -1,7 +1,7 @@
 from pydantic import BaseModel
 from pydantic_ai import Tool
 
-from patch_file_lib import process_patch, open_file, write_file, remove_file
+from tools.patch_file_lib import process_patch, open_file, write_file, remove_file
 
 
 class PatchFileArgs(BaseModel):
